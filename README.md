@@ -11,3 +11,11 @@ In short, topological analysis looks at exploring the structure of data in high-
     - [persim](https://github.com/scikit-tda/persim): Everything to do with persistence diagrams.
     - [tadasets](https://github.com/scikit-tda/tadasets): Synthetic topological datasets for easy exploration with the above tools.
 
+### Resources
+
+For more information on topological analysis with the above tools, checkout the [scikit-TDA tutorial](https://docs.scikit-tda.org/en/latest/notebooks/scikit-tda%20Tutorial.html). 
+
+For information on topological analysis more generally, have a look at:
+- [Persistent Homology: A Step by Step Introduction for Newcomers](documents/FugacciEtAl2016.pdf)
+- [Clustering and Topological Data Analysis: Comparison and Application](documents/CombsBihl2023.pdf)
+- [Introduction to Persistent Homology](https://www.youtube.com/watch?v=2PSqWBIrn90)
